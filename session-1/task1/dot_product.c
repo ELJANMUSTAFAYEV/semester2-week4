@@ -10,10 +10,11 @@
     float b[]={ 2.0,3.0,4.0,5.0,6.0 };
     float d;
 
-    /*
-    Code to compute the dot product
-    Store your answer in d
-    print your final answer
-    */
+
+   for(int i=0;i<5;i++){
+      d=d+a[i]*b[i];
+ 
+   }
+   printf("%f ",d);
     return 0;
  }

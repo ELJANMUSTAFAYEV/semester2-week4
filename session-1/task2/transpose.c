@@ -14,5 +14,22 @@
     Write code for the transpose - you can use other variables as necessary but not a cpoy of the matrix 
     Print the transpose.
     */
+      for(int  i=0;i<4;i++){
+      for(int j=0;j<4;j++){
+
+         a[i][j]=2*i-j;
+         printf("%d ",a[i][j]);
+      
+      }
+      printf("\n");
+    }
+         for(int  i=0;i<4;i++){
+      for(int j=0;j<4;j++){
+
+         printf("%d ",a[j][i]);
+      
+      }
+      printf("\n");
+    }
     return 0;
  }

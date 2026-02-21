@@ -16,7 +16,19 @@
 
 int main( int argc, char **argv ) {
     double Pi = 3.1415926535897932;
+    float n=atof(argv[1]);
+    float res=1;
+   
 
+    for(int i=0;i<n;i++){
+        if(i&1){
+        res+=(1/((float)2*i+3));
+        }
+        else{
+        res-=(1/((float)2*i+3));
+        }
+    }
+    printf("\n%f %f\n ",4*res,fabs(res*4-Pi));
     /*
     Your code
     */

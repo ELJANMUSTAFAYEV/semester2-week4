@@ -18,6 +18,9 @@ int main( int argc, char **argv ) {
     /*
     Your code
     */
-
+    int n=atoi(argv[1]);
+    char *x=argv[2];
+    float f=atof(argv[3]);
+    printf("%d %s %f\n",n,x,f);
     return 0;
 }
